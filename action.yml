@@ -1,0 +1,35 @@
+name: MAGA Pocket CI
+description: Compare JUnit reports and flag new failures or missing tests
+branding:
+  icon: check-square
+  color: blue
+inputs:
+  baseline:
+    description: Path to the previous JUnit report
+    required: true
+  current:
+    description: Path to the current JUnit report
+    required: true
+  gate:
+    description: Fail on new failures, missing tests and newly skipped tests
+    default: 'true'
+outputs:
+  regressions:
+    description: Tests that went from passing to failing
+    value: ${{ steps.diff.outputs.regressions }}
+  missing:
+    description: Test IDs absent in current report
+    value: ${{ steps.diff.outputs.missing }}
+  blocked:
+    description: Whether the differential gate detected a problem
+    value: ${{ steps.diff.outputs.blocked }}
+runs:
+  using: composite
+  steps:
+    - id: diff
+      shell: bash
+      env:
+        BASE_REPORT: ${{ inputs.baseline }}
+        NEW_REPORT: ${{ inputs.current }}
+        ENABLE_GATE: ${{ inputs.gate }}
+      run: python -I -B "$GITHUB_ACTION_PATH/ci.py"

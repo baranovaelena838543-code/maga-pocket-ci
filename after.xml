@@ -1,0 +1,6 @@
+<testsuite name="example">
+ <testcase name="login"><failure message="AssertionError: expected 200, got 403"/></testcase>
+ <testcase name="export"/>
+ <testcase name="cache"><error/></testcase>
+ <testcase name="checkout"><skipped/></testcase>
+</testsuite>

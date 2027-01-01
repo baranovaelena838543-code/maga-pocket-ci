@@ -1,0 +1,7 @@
+<testsuite name="example">
+ <testcase name="login"/>
+ <testcase name="export"><failure/></testcase>
+ <testcase name="cache"><error/></testcase>
+ <testcase name="checkout"/>
+ <testcase name="search"/>
+</testsuite>

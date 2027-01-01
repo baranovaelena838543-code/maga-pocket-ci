@@ -1,0 +1,25 @@
+test_action (test_ci.Action.test_action) ... ok
+test_unattributed_error (test_ci.Action.test_unattributed_error) ... ok
+test_block (test_pocket.Tests.test_block) ... ok
+test_bounds (test_pocket.Tests.test_bounds) ... ok
+test_color (test_pocket.Tests.test_color) ... ok
+test_duplicates (test_pocket.Tests.test_duplicates) ... ok
+test_empty (test_pocket.Tests.test_empty) ... ok
+test_plain (test_pocket.Tests.test_plain) ... ok
+test_priority (test_pocket.Tests.test_priority) ... ok
+test_reject (test_pocket.Tests.test_reject) ... ok
+test_scan (test_pocket.Tests.test_scan) ... ok
+test_secrets (test_pocket.Tests.test_secrets) ... ok
+test_status (test_pocket.Tests.test_status) ... ok
+test_unicode (test_pocket.Tests.test_unicode) ... ok
+test_all_transitions (test_review.Review.test_all_transitions) ... ok
+test_bad_inputs (test_review.Review.test_bad_inputs) ... ok
+test_details (test_review.Review.test_details) ... ok
+test_example (test_review.Review.test_example) ... ok
+test_missing_is_not_recovered (test_review.Review.test_missing_is_not_recovered) ... ok
+test_namespaced (test_review.Review.test_namespaced) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.543s
+
+OK

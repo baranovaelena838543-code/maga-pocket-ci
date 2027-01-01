@@ -1,0 +1,13 @@
+L2 x1 test_unattributed_error (test_ci.Action.test_unattributed_error) ... ok
+L12 x1 test_secrets (test_pocket.Tests.test_secrets) ....
+L13 x1 test_status (test_pocket.Tests.test_status) ... ok
+L14 x1 test_unicode (test_pocket.Tests.test_unicode) ... ok
+L15 x1 test_all_transitions (test_review.Review.test_all_transitions) ... ok
+L16 x1 test_bad_inputs (test_review.Review.test_bad_inputs) ... ok
+L17 x1 test_details (test_review.Review.test_details) ... ok
+L18 x1 test_example (test_review.Review.test_example) ... ok
+L19 x1 test_missing_is_not_recovered (test_review.Review.test_missing_is_not_recovered) ... ok
+L20 x1 test_namespaced (test_review.Review.test_namespaced) ... ok
+L22 x1 ----------------------------------------------------------------------
+L23 x1 Ran 20 tests in 0.543s
+L25 x1 OK

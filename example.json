@@ -1,0 +1,58 @@
+{
+  "baseline": 5,
+  "current": 4,
+  "counts": {
+    "regressions": 1,
+    "new_failures": 0,
+    "still_failing": 1,
+    "recovered": 1,
+    "missing": 1,
+    "now_skipped": 1,
+    "added_skipped": 0,
+    "added_passes": 0,
+    "resumed": 0,
+    "unchanged": 0
+  },
+  "changes": {
+    "regressions": [
+      {
+        "classname": "",
+        "name": "login",
+        "before": "passed",
+        "after": "failed"
+      }
+    ],
+    "still_failing": [
+      {
+        "classname": "",
+        "name": "cache",
+        "before": "failed",
+        "after": "failed"
+      }
+    ],
+    "recovered": [
+      {
+        "classname": "",
+        "name": "export",
+        "before": "failed",
+        "after": "passed"
+      }
+    ],
+    "missing": [
+      {
+        "classname": "",
+        "name": "search",
+        "before": "passed",
+        "after": "absent"
+      }
+    ],
+    "now_skipped": [
+      {
+        "classname": "",
+        "name": "checkout",
+        "before": "passed",
+        "after": "skipped"
+      }
+    ]
+  }
+}
