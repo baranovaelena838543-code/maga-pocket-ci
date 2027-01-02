@@ -1,0 +1,4 @@
+{"revision":"r1","resource":"checkout","check":"unit","id":"A","status":"pass"}
+{"revision":"r1","resource":"checkout","check":"unit","id":"A","status":"fail"}
+{"revision":"r1","resource":"catalog","check":"unit","id":"B","status":"pass"}
+{"revision":"r0","resource":"search","check":"unit","id":"C","status":"block"}

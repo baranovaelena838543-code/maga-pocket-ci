@@ -51,3 +51,7 @@ The example posts counts to the job summary. Outputs are regressions, missing an
 ## Pilot invitation
 
 Try one pair of reports in advisory mode and share any mismatch via the pilot feedback issue template. Use invented case names. See [measurements](RESULTS.md) for what we have verified locally.
+
+## Optional MAGA DEV module
+
+[MAGA DEV Focus 1.26.0](maga-focus/README.md) provides offline triage of redacted findings, API catalog filtering and static HTML checks. It is separate from the JUnit comparison action.
